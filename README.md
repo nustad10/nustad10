@@ -29,4 +29,10 @@ I've also built more than 40 plugins for Stoneworks, including land claims, prof
 
 One of our servers froze for 2 seconds out of nowhere. A plugin's daily self-check was writing 66,000 log lines at once, and everything had to wait for the console to catch up. It writes a short summary now, and the full list goes to a file.
 
+### GitHub stats
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=nustad10&amp;hide_border=true&amp;border_radius=6&amp;background=102E37&amp;stroke=2F6D70&amp;ring=E0613F&amp;fire=F0805A&amp;currStreakNum=FFF3D2&amp;currStreakLabel=F8DCA6&amp;sideNums=F59A62&amp;sideLabels=FFF3D2&amp;dates=9FC0B8" alt="Total contributions, current streak and longest streak">
+</p>
+
 My repos are private, but I'm happy to talk through how any of this works.
